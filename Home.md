@@ -11,6 +11,7 @@ Welcome to the uchuva wiki!
  - Configure for HTCondor
  - Configure for OpenLava, Torque, SLURM
  - Add more programs
+ - How to monitor Uchuva
 
 ## Developers
  - How to generate the api client in my fav language
