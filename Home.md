@@ -17,3 +17,4 @@ Welcome to the uchuva wiki!
  - How to generate the api client in my fav language
  - How to use the API
  - Example
+ - Testing
