@@ -9,16 +9,15 @@
 ## Administrators
  - [The configure file](https://github.com/carlochess/uchuva/wiki/Instalation)
  - [Configure for HTCondor](https://github.com/carlochess/uchuva/wiki/HTCondor-and-Docker)
- - Configure for OpenLava, Torque, SLURM
+ - [Configure for OpenLava, Torque, SLURM](https://github.com/carlochess/uchuva/wiki/Wls)
  - Add more programs
- - How to monitor Uchuva
+ - [How to monitor Uchuva](https://github.com/carlochess/uchuva/wiki/Monitor)
  - Adding TTY.js
 
 ## Developers
- - How to generate the api client in my fav language
- - How to use the API
- - Example
+ - [How to generate and use the REST api](https://github.com/carlochess/uchuva/wiki/REST-API)
+ - [Example]()
  - [Testing](https://github.com/carlochess/uchuva/wiki/Testing)
- - Continuos delivery/Continuos deployment/Continuos Integration
- - Vagrant
- - Docker
+ - [Continuos delivery/Continuos deployment/Continuos Integration](https://github.com/carlochess/uchuva/wiki/Jenkins)
+ - [Vagrant](https://github.com/carlochess/uchuva/wiki/Vagrant)
+ - [Docker](https://github.com/carlochess/uchuva/wiki/Docker)
