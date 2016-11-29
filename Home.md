@@ -18,3 +18,4 @@ Welcome to the uchuva wiki!
  - How to use the API
  - Example
  - Testing
+ - Continuos delivery/Continuos deployment/Continuos Integration
