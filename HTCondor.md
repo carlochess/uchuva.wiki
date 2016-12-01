@@ -25,15 +25,18 @@ Download The [HTCondor.msi](https://research.cs.wisc.edu/htcondor/downloads/) cu
 
 ### Mac
 
+```
 $ brew tap pegasus-isi/tools
 $ brew install htcondor
+```
 
 Una vez la instalación se complete será necesario iniciar el servicio de HTCondor:
 
+```
 $ brew tap homebrew/services
 $ brew services list
 $ brew services start htcondor
-
+```
 ## Configuring SOAP
 
 > sudo nano /etc/condor/config.d/condor_config.local
