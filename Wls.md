@@ -1,6 +1,13 @@
-# Configure for OpenLava, Torque, SLURM
-...
-## Having Uchuva and the main submiter in same node
+# Configuring the workloaders
 
-## Using SSH
+## OpenLava
+
+## Torque
+
+## SLURM
+
+
+# Having Uchuva and the main submiter in same node
+
+# Using SSH
 SSH keys
