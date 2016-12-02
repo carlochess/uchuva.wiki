@@ -1,4 +1,6 @@
-# Index
+# Uchuva
+- [Intro](https://github.com/carlochess/uchuva/wiki/Introduction)
+
 ## Users
  - How to create an account
  - How to create a Dag
@@ -7,11 +9,12 @@
  - Using the developers API playground
 
 ## Administrators
- - [The configure file](https://github.com/carlochess/uchuva/wiki/Instalation)
- - [Configure for HTCondor](https://github.com/carlochess/uchuva/wiki/HTCondor-and-Docker)
- - [Configure for OpenLava, Torque, SLURM](https://github.com/carlochess/uchuva/wiki/Wls)
+ - [The configuration file](https://github.com/carlochess/uchuva/wiki/Instalation)
+ - [Configure HTCondor](https://github.com/carlochess/uchuva/wiki/HTCondor)
+ - [Configure OpenLava, Torque, SLURM](https://github.com/carlochess/uchuva/wiki/Wls)
  - Add more programs
  - [How to monitor Uchuva](https://github.com/carlochess/uchuva/wiki/Monitor)
+ - [Configure HTCondor with Docker](https://github.com/carlochess/uchuva/wiki/HTCondor-and-Docker)
  - Adding TTY.js
 
 ## Developers
