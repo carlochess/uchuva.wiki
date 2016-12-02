@@ -1,5 +1,7 @@
 Welcome to the uchuva wiki!
 
+Please, read the [introduction](https://github.com/carlochess/uchuva/wiki/Introduction)
+
 ## Users
  - How to create an account
  - How to create a Dag
