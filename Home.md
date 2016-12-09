@@ -17,6 +17,7 @@ Please, read the [introduction](https://github.com/carlochess/uchuva/wiki/Introd
  - [How to monitor Uchuva](https://github.com/carlochess/uchuva/wiki/Monitor)
  - [Configure HTCondor with Docker](https://github.com/carlochess/uchuva/wiki/HTCondor-and-Docker)
  - Adding TTY.js
+ - Seed database
 
 ## Developers
  - [How to generate and use the REST api](https://github.com/carlochess/uchuva/wiki/REST-API)
@@ -25,3 +26,5 @@ Please, read the [introduction](https://github.com/carlochess/uchuva/wiki/Introd
  - [Continuos delivery/Continuos deployment/Continuos Integration](https://github.com/carlochess/uchuva/wiki/Jenkins)
  - [Vagrant](https://github.com/carlochess/uchuva/wiki/Vagrant)
  - [Docker](https://github.com/carlochess/uchuva/wiki/Docker)
+ - Seed database
+ - Internalization
