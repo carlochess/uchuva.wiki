@@ -2,11 +2,7 @@
 - [Intro](https://github.com/carlochess/uchuva/wiki/Introduction)
 
 ## Users
- - How to create an account
- - How to create a Dag
- - How to run a Dag
- - How to monitor a dag execution
- - Using the developers API playground
+ - [User manual](https://github.com/carlochess/uchuva/wiki/Users-manual)
 
 ## Administrators
  - [The configuration file](https://github.com/carlochess/uchuva/wiki/Instalation)
